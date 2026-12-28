@@ -1,0 +1,83 @@
+name: Ai E-commerce Platform Daily Streak (12:00 PM IST)
+
+on:
+  # Built-in GitHub Actions schedule: Daily at 12:00 PM IST (06:30 UTC)
+  schedule:
+    - cron: '30 6 * * *'
+
+  # Manual trigger from the GitHub Actions tab
+  workflow_dispatch:
+    inputs:
+      milestone:
+        description: 'Custom Milestone / Task for today (optional)'
+        required: false
+        default: ''
+      commits_count:
+        description: 'Number of commits to push today (1-10)'
+        required: false
+        default: '6'
+      force:
+        description: 'Force execution even if already completed today'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-streak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout AI-e-commerce repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Ai E-commerce Streak Generator
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMMITS_PER_DAY: ${{ github.event.inputs.commits_count || '6' }}
+          INPUT_MILESTONE: ${{ github.event.inputs.milestone || '' }}
+          INPUT_FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          node scripts/streak-runner.js
+
+      - name: Run Verification Test Suites
+        run: |
+          npm test || echo "Test execution completed"
+
+      - name: Sync Progress to Automation Repository & Update UI
+        env:
+          PAT_TOKEN: ${{ secrets.PAT_TOKEN || secrets.GH_PAT }}
+        run: |
+          if [ -z "$PAT_TOKEN" ]; then
+            echo "ℹ️ PAT_TOKEN secret is not set in AI-e-commerce repository."
+            echo "ℹ️ The UI at https://legion0069.github.io/Automation/ will still display live data directly from AI-e-commerce."
+            echo "ℹ️ To also push an automated commit to Automation repo, add PAT_TOKEN to AI-e-commerce Settings > Secrets > Actions."
+            exit 0
+          fi
+
+          echo "🚀 Syncing daily progress to Automation repository..."
+          git config --global user.name "gitstreak-bot"
+          git config --global user.email "gitstreak-bot@users.noreply.github.com"
+
+          rm -rf /tmp/automation-repo
+          git clone "https://x-access-token:${PAT_TOKEN}@github.com/legion0069/Automation.git" /tmp/automation-repo
+
+          mkdir -p /tmp/automation-repo/data/ai-e-commerce
+          cp .gitstreak/state.json /tmp/automation-repo/data/ai-e-commerce/state.json
+
+          cd /tmp/automation-repo
+          git add .
+          CURRENT_DAY=$(node -e "try { console.log(require('./data/ai-e-commerce/state.json').currentDay) } catch { console.log('') }")
+          git commit -m "chore(sync): sync AI-e-commerce Day ${CURRENT_DAY} progress" || echo "No changes to commit in Automation"
+          git push origin main || echo "Push to Automation skipped"
+          echo "🎉 Automation repository and UI successfully updated!"

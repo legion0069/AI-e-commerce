@@ -1,0 +1,166 @@
+{
+  "projectName": "Ai E-commerce platform",
+  "repoName": "AI-e-commerce",
+  "repoOwner": "legion0069",
+  "currentDay": 1,
+  "totalDays": 30,
+  "commitsPerDay": 6,
+  "cronTime": "12:00",
+  "timezone": "Asia/Kolkata",
+  "status": "active",
+  "lastRunDate": null,
+  "totalCommitsPushed": 0,
+  "plan": [
+    {
+      "day": 1,
+      "title": "Project Setup, Architecture & E-commerce Domain Schemas",
+      "description": "Scaffold repository structure, core schemas for products, variants, categories, users, carts, orders, payments, and automated test framework."
+    },
+    {
+      "day": 2,
+      "title": "Product Catalog, Variants & Category Taxonomy Store",
+      "description": "Implement persistent catalog management with SKUs, size/color variants, media metadata, attribute tags, and hierarchical category trees."
+    },
+    {
+      "day": 3,
+      "title": "Multi-Warehouse Inventory & Stock Reservation Engine",
+      "description": "Track real-time stock levels across warehouses with atomic reservations, low-stock thresholds, backorder flags, and reservation expiry."
+    },
+    {
+      "day": 4,
+      "title": "Storefront Search, Faceted Filtering & Fuzzy Matching",
+      "description": "Build keyword search with typo tolerance, faceted filters (price, brand, rating, attributes), sorting rules, and pagination."
+    },
+    {
+      "day": 5,
+      "title": "Shopping Cart Service & Persistent Session Sync",
+      "description": "Create cart CRUD operations supporting guest-to-user cart merging, quantity caps, live stock validation, and subtotal recalculation."
+    },
+    {
+      "day": 6,
+      "title": "Pricing Engine, Discounts, Coupons & Tax Calculator",
+      "description": "Implement tiered pricing, promo codes, stackable discount guardrails, BOGO rules, currency formatting, and regional tax calculations."
+    },
+    {
+      "day": 7,
+      "title": "User Accounts, Profiles, Saved Addresses & Auth Layer",
+      "description": "Build authentication tokens, password hashing, profile management, saved shipping/billing addresses, and session revocation."
+    },
+    {
+      "day": 8,
+      "title": "Checkout Orchestrator & Order Lifecycle State Machine",
+      "description": "Coordinate cart lock, stock reservation, payment authorization, and order transitions (pending, paid, packed, shipped, delivered, cancelled)."
+    },
+    {
+      "day": 9,
+      "title": "Payment Gateway Adapter & Idempotent Webhook Processor",
+      "description": "Provide pluggable payment gateway interface with idempotency keys, signature verification, retries, and partial/full refund handling."
+    },
+    {
+      "day": 10,
+      "title": "Shipping Rate Calculator, Carrier Selection & Fulfillment Tracker",
+      "description": "Compute zone/weight-based shipping rates, estimated delivery windows, label payloads, and shipment tracking event timelines."
+    },
+    {
+      "day": 11,
+      "title": "AI Semantic Product Search & Vector Embeddings Engine",
+      "description": "Rank products by natural-language intent similarity using TF-IDF/vector embeddings and hybrid lexical + semantic score fusion."
+    },
+    {
+      "day": 12,
+      "title": "AI Personalized Recommendations & Cross-Sell Bundles",
+      "description": "Generate personalized home feeds, similar-item shelves, and frequently-bought-together bundles from user behavior and order history."
+    },
+    {
+      "day": 13,
+      "title": "AI Shopping Assistant Chatbot (Guided Product Discovery)",
+      "description": "Build conversational shopping assistant that clarifies needs, filters catalog options, compares specs, and adds items to cart."
+    },
+    {
+      "day": 14,
+      "title": "AI Dynamic Pricing & Demand Elasticity Optimizer",
+      "description": "Recommend margin-safe price adjustments based on demand velocity, competitor benchmarks, inventory age, and conversion elasticity."
+    },
+    {
+      "day": 15,
+      "title": "AI Review Summarizer, Sentiment Analysis & Fake-Review Filter",
+      "description": "Aggregate verified customer reviews into pros/cons summaries, aspect sentiment scores, and anomaly flags for suspicious spam reviews."
+    },
+    {
+      "day": 16,
+      "title": "AI Inventory Demand Forecasting & Reorder Alert Engine",
+      "description": "Forecast SKU-level demand with seasonal moving averages, safety stock buffers, stockout ETA estimates, and automated reorder suggestions."
+    },
+    {
+      "day": 17,
+      "title": "AI Visual Search & Attribute Tagging Pipeline",
+      "description": "Extract structured catalog tags (style, color, material, occasion) and support visual-descriptor similarity matching for discovery."
+    },
+    {
+      "day": 18,
+      "title": "AI Fraud Detection & Order Risk Scoring Engine",
+      "description": "Score checkout risk using velocity checks, address mismatches, device signals, and order anomalies with hold/review/approve actions."
+    },
+    {
+      "day": 19,
+      "title": "AI Abandoned-Cart Recovery & Personalized Promo Generator",
+      "description": "Detect abandoned carts, rank recovery likelihood, time reminder sequences, and generate targeted incentive offers with margin caps."
+    },
+    {
+      "day": 20,
+      "title": "Wishlist, Price-Drop Alerts & Back-in-Stock Notifications",
+      "description": "Support user wishlists, price threshold subscriptions, restock event dispatchers, and notification deduplication."
+    },
+    {
+      "day": 21,
+      "title": "Returns, Refunds & RMA Workflow Automation",
+      "description": "Manage return eligibility windows, RMA approvals, restocking inspections, store credit vs. refund routing, and exchange orders."
+    },
+    {
+      "day": 22,
+      "title": "Vendor Marketplace, Multi-Seller Payouts & Commission Engine",
+      "description": "Enable multi-vendor listings, order splitting per seller, commission fee ledgers, and scheduled payout reconciliation."
+    },
+    {
+      "day": 23,
+      "title": "REST API Layer, Rate Limiting & Webhook Event Dispatcher",
+      "description": "Expose modular REST endpoints for catalog, cart, checkout, orders, AI services, and signed outbound webhook delivery."
+    },
+    {
+      "day": 24,
+      "title": "Interactive Web UI: Storefront Catalog, Product Page & Search",
+      "description": "Build responsive storefront views with category navigation, faceted filters, variant selectors, review summaries, and live search."
+    },
+    {
+      "day": 25,
+      "title": "Interactive Web UI: Cart Drawer, Checkout Flow & Order History",
+      "description": "Create slide-over cart drawer, multi-step checkout with coupon/shipping previews, order confirmation, and shipment tracking timeline."
+    },
+    {
+      "day": 26,
+      "title": "Interactive Web UI: AI Shopping Copilot & Smart Merchandising",
+      "description": "Integrate interactive AI assistant drawer, personalized shelf badges, dynamic comparison cards, and visual discovery controls."
+    },
+    {
+      "day": 27,
+      "title": "Admin Analytics Dashboard: GMV, Conversion Funnel & Inventory Health",
+      "description": "Build merchant dashboard tracking gross merchandise value, AOV, cart abandonment rate, cohort retention, and low-stock risk."
+    },
+    {
+      "day": 28,
+      "title": "End-to-End Integration Testing & High-Concurrency Load Benchmarks",
+      "description": "Add comprehensive tests simulating flash-sale checkout races, idempotent webhooks, search latency, and AI ranking throughput."
+    },
+    {
+      "day": 29,
+      "title": "Security Hardening, PCI/GDPR Compliance & Caching Optimization",
+      "description": "Implement PII redaction, CSRF/rate-limit guards, audit logging, GDPR export/erasure flows, and hot-catalog caching."
+    },
+    {
+      "day": 30,
+      "title": "Production Packaging, Documentation & v1.0.0 Release",
+      "description": "Finalize CLI tooling, OpenAPI specifications, deployment templates, merchant user guide, benchmark report, and official v1.0.0 release."
+    }
+  ],
+  "history": []
+}

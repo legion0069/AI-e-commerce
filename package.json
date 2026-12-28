@@ -1,0 +1,23 @@
+{
+  "name": "ai-e-commerce",
+  "version": "0.1.0",
+  "description": "Ai E-commerce platform — Autonomous AI-powered commerce platform with catalog & inventory management, semantic product search, personalized recommendations, dynamic pricing, fraud detection, checkout orchestration, and analytics.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/",
+    "streak": "node scripts/streak-runner.js"
+  },
+  "keywords": [
+    "ai",
+    "ecommerce",
+    "recommendations",
+    "semantic-search",
+    "dynamic-pricing",
+    "fraud-detection",
+    "automation"
+  ],
+  "author": "legion0069",
+  "license": "MIT",
+  "dependencies": {}
+}
