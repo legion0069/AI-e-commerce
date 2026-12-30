@@ -35,7 +35,7 @@ Runs automatically using GitHub Actions' built-in `schedule` trigger on `main` (
 ## 30-Day Autonomous Development Roadmap
 
 - [x] **Day 1**: Project Setup, Architecture & E-commerce Domain Schemas
-- [ ] **Day 2**: Product Catalog, Variants & Category Taxonomy Store
+- [x] **Day 2**: Product Catalog, Variants & Category Taxonomy Store
 - [ ] **Day 3**: Multi-Warehouse Inventory & Stock Reservation Engine
 - [ ] **Day 4**: Storefront Search, Faceted Filtering & Fuzzy Matching
 - [ ] **Day 5**: Shopping Cart Service & Persistent Session Sync
