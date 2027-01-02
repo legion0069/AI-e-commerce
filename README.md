@@ -38,7 +38,7 @@ Runs automatically using GitHub Actions' built-in `schedule` trigger on `main` (
 - [x] **Day 2**: Product Catalog, Variants & Category Taxonomy Store
 - [x] **Day 3**: Multi-Warehouse Inventory & Stock Reservation Engine
 - [x] **Day 4**: Storefront Search, Faceted Filtering & Fuzzy Matching
-- [ ] **Day 5**: Shopping Cart Service & Persistent Session Sync
+- [x] **Day 5**: Shopping Cart Service & Persistent Session Sync
 - [ ] **Day 6**: Pricing Engine, Discounts, Coupons & Tax Calculator
 - [ ] **Day 7**: User Accounts, Profiles, Saved Addresses & Auth Layer
 - [ ] **Day 8**: Checkout Orchestrator & Order Lifecycle State Machine
